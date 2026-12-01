@@ -68,3 +68,16 @@ fig, ax = plt.subplots(figsize=(8, 5))
 sns.barplot(data=regionRev, x="region", y="revenue")
 plt.tight_layout()
 plt.show()  
+# Using the Seaborn version, it's easier to create aesthetically pleasing and informative visualizations with less code. 
+
+print()
+#EXCERCISE 6: Multiple Aggregations
+region_summary = (
+    df.groupby("region")
+    .agg(
+        total_revenue=("revenue", "sum"),
+        order_count=("order_id", "count"),
+    )
+    .reset_index()
+)
+print(region_summary)
