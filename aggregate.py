@@ -1,3 +1,8 @@
+# ---SELF REFLECTION QUESTIONS ---
+#1) Yes, if someone who hasn't seen the data before, they would be able to understand the insights from the visualizations. The charts are clear and labeled appropriately, making it easy to interpret the information presented.
+#2) Q1 - 
+
+
 
 import pandas as pd
 import matplotlib.pyplot as plt
@@ -81,3 +86,9 @@ region_summary = (
     .reset_index()
 )
 print(region_summary)
+# South region has the most orders. 
+# West has the highest average order value at $1,200.00.
+
+print()
+#EXCERCISE 7: Notebook Tidy-Up
+# ?
